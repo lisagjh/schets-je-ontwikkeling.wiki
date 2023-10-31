@@ -26,9 +26,9 @@ Dit is het uiteindelijke resultaat geworden:
 
 ![41C84B14-9C98-4559-9224-D02973A5D514_1_201_a](https://github.com/lisagjh/schets-je-ontwikkeling/assets/131701505/b2155539-463c-4517-a1c5-92fa65a9ac98)
 
-Ik begin met een grote valkuil in de weg. Hier staan een aantal dingen waar ik nog wat moeite mee heb, zoals plannen. Ik kan erg slecht plannen, en merk dat ik nog steeds vaak dingen uitstel.
+Ik begin met een grote valkuil in de weg. Hier staan een aantal dingen waar ik nog wat moeite mee heb, zoals plannen. Ik kan erg slecht plannen, en merk dat ik nog steeds vaak dingen uitstel. Verder staan er meer persoonlijke dingen bij, zoals mentale gezondheid en chronische pijn. Met beide struggle ik nog steeds een beetje, maar het gaat een stuk beter dan eerst. Dit zijn wel dingen die voor mij echte valkuilen zijn, en waar ik me soms nog wel zorgen om maak.
 
-Daarna een aantal dingen die goed gaan. Zoals de opleiding zelf die ik erg leuk vind, en de communicatie en samenwerking met klasgenoten wat erg goed gaat.
+Daarna een aantal dingen die goed gaan. Zoals de opleiding zelf die ik erg leuk vind, en de communicatie en samenwerking met klasgenoten wat erg goed gaat. Ook begin ik HTML en CSS steeds beter te begrijpen.
 
 Dan nog een aantal dingen die mij helpen, zoals mijn vrienden en familie, en mijn hobby's.
 
