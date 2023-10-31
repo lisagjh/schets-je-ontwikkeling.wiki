@@ -27,8 +27,12 @@ Dit is het uiteindelijke resultaat geworden:
 ![41C84B14-9C98-4559-9224-D02973A5D514_1_201_a](https://github.com/lisagjh/schets-je-ontwikkeling/assets/131701505/b2155539-463c-4517-a1c5-92fa65a9ac98)
 
 Ik begin met een grote valkuil in de weg. Hier staan een aantal dingen waar ik nog wat moeite mee heb, zoals plannen. Ik kan erg slecht plannen, en merk dat ik nog steeds vaak dingen uitstel.
+
 Daarna een aantal dingen die goed gaan. Zoals de opleiding zelf die ik erg leuk vind, en de communicatie en samenwerking met klasgenoten wat erg goed gaat.
+
 Dan nog een aantal dingen die mij helpen, zoals mijn vrienden en familie, en mijn hobby's.
+
 En dan komen we bij semester 2 met een hobbel en veel vraagtekens. Hier heb ik uitstelgedrag en consistentie bij geschreven. Dit zijn dingen waar ik wat meer aan moet werken, omdat het anders ook echt een valkuil wordt.
+
 We eindigen bij een vlag met het woord "Frontender". Dat is wat ik wil bereiken, een goede frontender worden, en na deze opleiding in dit veld aan het werk gaan.
 
