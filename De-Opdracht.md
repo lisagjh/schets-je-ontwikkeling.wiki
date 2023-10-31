@@ -1,0 +1,28 @@
+## Schets je ontwikkeling
+Maak een praatplaat waarin je jouw ontwikkeling van de afgelopen sprints en waar je naartoe wil in de komende sprints, laat zien.
+
+Voor deze opdracht moesten we gaan schetsen hoe wij de afgelopen weken hebben ervaren, wat goed ging en wat minder goed ging, welke overwinningen en welke valkuilen je bent tegengekomen.
+
+## Analyse
+![984A6414-72F3-4E8F-B23B-1A91908116AB_1_105_c](https://github.com/lisagjh/schets-je-ontwikkeling/assets/131701505/6e003f84-7902-4c3e-8ebb-f11c820ab130)
+
+Ik ben begonnen met dingen die wel en niet goed gingen op postits schrijven of schetsen, en deze op een tijdlijn plakken, zoals hier boven te zien is. De meeste van deze postits zijn meer gericht op prive dingen dan op studie dingen. Ik denk dat dit komt doordat naar mijn idee de studie best goed gaat. Ik vind het erg leuk en begin HTML en CSS een beetje onder de knie te krijgen. 
+
+## Ontwerpen
+Daarna ben ik een aantal ideeën voor mijn praatplaat gaan schetsen. 
+
+![IMG_3789 groot](https://github.com/lisagjh/schets-je-ontwikkeling/assets/131701505/395a152f-0e66-418a-a762-fe359ce820ad)
+
+De eerste schets is een ballonvaart, met dingen die mij omhoog liften en omlaag trekken. 
+
+De tweede is een weg die ik afleg langs obstakels en dingen/mensen die mij verder helpen. 
+
+De derde was een soort sprookjesboek figuren idee, waar de villains mij tegenhouden. 
+
+## Praatplaat 
+Ik heb ervoor gekozen om mijn praatplaat digitaal te schetsen. Ik ben erg perfectionistisch, en weet dat ik anders teveel zou gummen of vijf keer opnieuw zou moeten beginnen. 
+
+Dit is het uiteindelijke resultaat geworden:
+
+![41C84B14-9C98-4559-9224-D02973A5D514_1_201_a](https://github.com/lisagjh/schets-je-ontwikkeling/assets/131701505/b2155539-463c-4517-a1c5-92fa65a9ac98)
+
